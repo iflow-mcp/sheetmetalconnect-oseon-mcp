@@ -3,7 +3,7 @@ requires = ["setuptools>=61.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "trumpf-oseon-mcp"
+name = "iflow-mcp_sheetmetalconnect-trumpf-oseon-mcp"
 version = "2.0.0"
 description = "Modular MCP Server for TRUMPF Oseon API - Read-only customer and production order management with pagination"
 readme = "README.md"
